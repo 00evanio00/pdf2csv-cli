@@ -41,3 +41,6 @@ output/
 pdf/
 *.csv
 *.pdf
+
+.devenv
+.direnv
